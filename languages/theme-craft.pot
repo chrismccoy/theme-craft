@@ -1,0 +1,1488 @@
+# Copyright (C) 2026 Fris
+# This file is distributed under the GNU General Public License v2 or later.
+msgid ""
+msgstr ""
+"Project-Id-Version: Theme Craft 1.0.0\n"
+"Report-Msgid-Bugs-To: https://example.com/theme-craft/\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"X-Domain: theme-craft\n"
+
+#: archive.php:64
+msgid "Archive"
+msgstr ""
+
+#. translators: %s: month and year, for example "July 2026".
+#: archive.php:107
+msgid "← %s"
+msgstr ""
+
+#. translators: %s: month and year, for example "September 2026".
+#: archive.php:119
+msgid "%s →"
+msgstr ""
+
+#. translators: %s: number of items released in a year.
+#: archive.php:147 inc/rest-catalog.php:189
+msgid "%s theme"
+msgid_plural "%s themes"
+msgstr[0] ""
+msgstr[1] ""
+
+#. translators: 1: abbreviated month, 2: number of items.
+#: archive.php:166
+msgid "%1$s · %2$s"
+msgstr ""
+
+#. translators: %s: number of entries in this archive.
+#: archive.php:197
+msgid "%s entry, newest first"
+msgid_plural "%s entries, newest first"
+msgstr[0] ""
+msgstr[1] ""
+
+#: archive.php:213 inc/template-tags.php:418 template-parts/pagination.php:28
+msgid "Entries"
+msgstr ""
+
+#: category.php:44
+msgid "Categories"
+msgstr ""
+
+#. translators: %s: number of items in this category.
+#: category.php:121
+msgid "%s theme, newest first"
+msgid_plural "%s themes, newest first"
+msgstr[0] ""
+msgstr[1] ""
+
+#. translators: 1: current page number, 2: total number of pages.
+#: category.php:130 tag.php:130
+msgid "Page %1$s of %2$s"
+msgstr ""
+
+#: category.php:141 inc/rest-catalog.php:130 index.php:127 tag.php:141
+msgid "Themes"
+msgstr ""
+
+#. translators: 1: current year, 2: site name.
+#: footer.php:27
+msgid "© %1$s %2$s"
+msgstr ""
+
+#: header.php:35 inc/setup.php:57
+msgid "Primary"
+msgstr ""
+
+#: inc/customizer-defaults.php:43
+msgid "Identity & footer"
+msgstr ""
+
+#: inc/customizer-defaults.php:44
+msgid "The wordmark suffix, the footer blurb and the colophon line. The copyright year and site name are generated automatically."
+msgstr ""
+
+#: inc/customizer-defaults.php:46
+msgid "Wordmark suffix"
+msgstr ""
+
+#: inc/customizer-defaults.php:47
+msgid "Footer blurb"
+msgstr ""
+
+#: inc/customizer-defaults.php:48
+msgid "Footer column 1 heading"
+msgstr ""
+
+#: inc/customizer-defaults.php:49
+msgid "Footer column 2 heading"
+msgstr ""
+
+#: inc/customizer-defaults.php:50
+msgid "Colophon item 2"
+msgstr ""
+
+#: inc/customizer-defaults.php:51
+msgid "Colophon item 3"
+msgstr ""
+
+#: inc/customizer-defaults.php:52
+msgid "Currency symbol"
+msgstr ""
+
+#: inc/customizer-defaults.php:53
+msgid "Currency code, used in structured data"
+msgstr ""
+
+#: inc/customizer-defaults.php:54
+msgid "Label shown instead of a price on free items"
+msgstr ""
+
+#: inc/customizer-defaults.php:63
+msgid "Header"
+msgstr ""
+
+#: inc/customizer-defaults.php:64
+msgid "The button at the end of the primary navigation. Single posts replace it with their own buy or download link; the 404 and Downloads templates have their own pairs in their sections."
+msgstr ""
+
+#: inc/customizer-defaults.php:66
+msgid "Button label"
+msgstr ""
+
+#: inc/customizer-defaults.php:67
+msgid "Button link"
+msgstr ""
+
+#: inc/customizer-defaults.php:76
+msgid "Home — hero & catalogue"
+msgstr ""
+
+#: inc/customizer-defaults.php:77
+msgid "The opening screen and the filter bar beneath it."
+msgstr ""
+
+#: inc/customizer-defaults.php:79 inc/customizer-defaults.php:118 inc/customizer-defaults.php:214 inc/customizer-defaults.php:239 inc/customizer-defaults.php:315 inc/meta-fields.php:90
+msgid "Eyebrow"
+msgstr ""
+
+#: inc/customizer-defaults.php:80 inc/customizer-defaults.php:240
+msgid "Headline, first word"
+msgstr ""
+
+#: inc/customizer-defaults.php:81 inc/customizer-defaults.php:241
+msgid "Headline, second word"
+msgstr ""
+
+#: inc/customizer-defaults.php:82
+msgid "Headline, italic line"
+msgstr ""
+
+#: inc/customizer-defaults.php:83 inc/customizer-defaults.php:242 inc/customizer-defaults.php:316 inc/meta-fields.php:95 inc/meta-fields.php:277
+msgid "Standfirst"
+msgstr ""
+
+#: inc/customizer-defaults.php:84 inc/customizer-defaults.php:125
+msgid "Primary button label"
+msgstr ""
+
+#: inc/customizer-defaults.php:85 inc/customizer-defaults.php:126
+msgid "Primary button link"
+msgstr ""
+
+#: inc/customizer-defaults.php:86 inc/customizer-defaults.php:127
+msgid "Secondary button label"
+msgstr ""
+
+#: inc/customizer-defaults.php:87 inc/customizer-defaults.php:128
+msgid "Secondary button link"
+msgstr ""
+
+#: inc/customizer-defaults.php:88
+msgid "Statistic 1 — figure"
+msgstr ""
+
+#: inc/customizer-defaults.php:89
+msgid "Statistic 1 — unit"
+msgstr ""
+
+#: inc/customizer-defaults.php:90
+msgid "Statistic 1 — label"
+msgstr ""
+
+#: inc/customizer-defaults.php:91
+msgid "Statistic 2 — figure"
+msgstr ""
+
+#: inc/customizer-defaults.php:92
+msgid "Statistic 2 — unit"
+msgstr ""
+
+#: inc/customizer-defaults.php:93
+msgid "Statistic 2 — label"
+msgstr ""
+
+#: inc/customizer-defaults.php:94
+msgid "Statistic 3 — figure"
+msgstr ""
+
+#: inc/customizer-defaults.php:95
+msgid "Statistic 3 — unit"
+msgstr ""
+
+#: inc/customizer-defaults.php:96
+msgid "Statistic 3 — label"
+msgstr ""
+
+#: inc/customizer-defaults.php:97
+msgid "Statistic 4 — figure"
+msgstr ""
+
+#: inc/customizer-defaults.php:98
+msgid "Statistic 4 — unit"
+msgstr ""
+
+#: inc/customizer-defaults.php:99
+msgid "Statistic 4 — label"
+msgstr ""
+
+#: inc/customizer-defaults.php:100
+msgid "Featured card label, followed by its date"
+msgstr ""
+
+#: inc/customizer-defaults.php:101
+msgid "Filter bar accessible label"
+msgstr ""
+
+#: inc/customizer-defaults.php:102
+msgid "First filter label, followed by the total count"
+msgstr ""
+
+#: inc/customizer-defaults.php:103
+msgid "Catalogue search — accessible label"
+msgstr ""
+
+#: inc/customizer-defaults.php:104
+msgid "Catalogue search — placeholder"
+msgstr ""
+
+#: inc/customizer-defaults.php:105
+msgid "No results — heading"
+msgstr ""
+
+#: inc/customizer-defaults.php:106 inc/customizer-defaults.php:224
+msgid "No results — body"
+msgstr ""
+
+#: inc/customizer-defaults.php:115
+msgid "Home — bundle panel"
+msgstr ""
+
+#: inc/customizer-defaults.php:116
+msgid "The dark panel that closes the home page. Leave the heading empty to remove the panel entirely."
+msgstr ""
+
+#: inc/customizer-defaults.php:119
+msgid "Heading, first line"
+msgstr ""
+
+#: inc/customizer-defaults.php:120
+msgid "Heading, italic line"
+msgstr ""
+
+#: inc/customizer-defaults.php:121 inc/meta-fields.php:218
+msgid "Body"
+msgstr ""
+
+#: inc/customizer-defaults.php:122 inc/meta-fields.php:48
+msgid "Price"
+msgstr ""
+
+#: inc/customizer-defaults.php:123
+msgid "Price suffix"
+msgstr ""
+
+#: inc/customizer-defaults.php:124
+msgid "Comparison line"
+msgstr ""
+
+#: inc/customizer-defaults.php:129
+msgid "Badge 1"
+msgstr ""
+
+#: inc/customizer-defaults.php:130
+msgid "Badge 2"
+msgstr ""
+
+#: inc/customizer-defaults.php:131
+msgid "Badge 3"
+msgstr ""
+
+#: inc/customizer-defaults.php:140 inc/customizer-defaults.php:344 inc/customizer-defaults.php:364
+msgid "Single item"
+msgstr ""
+
+#: inc/customizer-defaults.php:141
+msgid "Fixed copy on the single view. Everything specific to one item — price, version, datasheet, changelog — is edited on the post itself."
+msgstr ""
+
+#: inc/customizer-defaults.php:143
+msgid "Back link label"
+msgstr ""
+
+#: inc/customizer-defaults.php:144
+msgid "Preview button label"
+msgstr ""
+
+#: inc/customizer-defaults.php:145
+msgid "Build section — eyebrow"
+msgstr ""
+
+#: inc/customizer-defaults.php:146
+msgid "Build section — heading"
+msgstr ""
+
+#: inc/customizer-defaults.php:147
+msgid "Build section — italic line"
+msgstr ""
+
+#: inc/customizer-defaults.php:148
+msgid "Contents section — eyebrow"
+msgstr ""
+
+#: inc/customizer-defaults.php:149
+msgid "Contents section — heading"
+msgstr ""
+
+#: inc/customizer-defaults.php:150
+msgid "Contents section — italic line"
+msgstr ""
+
+#: inc/customizer-defaults.php:151
+msgid "Contents section — body"
+msgstr ""
+
+#: inc/customizer-defaults.php:152
+msgid "License panel — eyebrow"
+msgstr ""
+
+#: inc/customizer-defaults.php:153
+msgid "License panel — heading prefix, followed by the item name"
+msgstr ""
+
+#: inc/customizer-defaults.php:154
+msgid "License panel — italic line"
+msgstr ""
+
+#: inc/customizer-defaults.php:155
+msgid "License panel — body"
+msgstr ""
+
+#: inc/customizer-defaults.php:156
+msgid "License panel — price suffix"
+msgstr ""
+
+#: inc/customizer-defaults.php:157
+msgid "License panel — badge 1"
+msgstr ""
+
+#: inc/customizer-defaults.php:158
+msgid "License panel — badge 2"
+msgstr ""
+
+#: inc/customizer-defaults.php:159
+msgid "License panel — badge 3"
+msgstr ""
+
+#: inc/customizer-defaults.php:160
+msgid "License panel — closing note"
+msgstr ""
+
+#: inc/customizer-defaults.php:161
+msgid "Changelog — eyebrow"
+msgstr ""
+
+#: inc/customizer-defaults.php:162
+msgid "Changelog — link label"
+msgstr ""
+
+#: inc/customizer-defaults.php:163
+msgid "Mobile bar — secondary label"
+msgstr ""
+
+#: inc/customizer-defaults.php:164
+msgid "Related items — heading"
+msgstr ""
+
+#: inc/customizer-defaults.php:173 inc/template-tags.php:158 inc/template-tags.php:417 template-parts/pagination.php:29
+msgid "Pages"
+msgstr ""
+
+#: inc/customizer-defaults.php:174
+msgid "The sticky index beside page content. Assign the Page Index menu under Menus to populate it."
+msgstr ""
+
+#: inc/customizer-defaults.php:176
+msgid "Index heading"
+msgstr ""
+
+#: inc/customizer-defaults.php:185
+msgid "Archives"
+msgstr ""
+
+#: inc/customizer-defaults.php:186
+msgid "Date, category and tag views."
+msgstr ""
+
+#: inc/customizer-defaults.php:188
+msgid "Date archive — eyebrow"
+msgstr ""
+
+#: inc/customizer-defaults.php:189
+msgid "Date archive — year index heading"
+msgstr ""
+
+#: inc/customizer-defaults.php:190
+msgid "Ledger column 1"
+msgstr ""
+
+#: inc/customizer-defaults.php:191
+msgid "Ledger column 2"
+msgstr ""
+
+#: inc/customizer-defaults.php:192
+msgid "Ledger column 3"
+msgstr ""
+
+#: inc/customizer-defaults.php:193
+msgid "Ledger column 4"
+msgstr ""
+
+#: inc/customizer-defaults.php:194
+msgid "Ledger column 5"
+msgstr ""
+
+#: inc/customizer-defaults.php:195
+msgid "Category — eyebrow"
+msgstr ""
+
+#: inc/customizer-defaults.php:196
+msgid "Category — sibling list heading"
+msgstr ""
+
+#: inc/customizer-defaults.php:197
+msgid "Category — statistic 1 label"
+msgstr ""
+
+#: inc/customizer-defaults.php:198
+msgid "Category — statistic 2 label"
+msgstr ""
+
+#: inc/customizer-defaults.php:199
+msgid "Category — statistic 3 label"
+msgstr ""
+
+#: inc/customizer-defaults.php:200
+msgid "Tag — eyebrow"
+msgstr ""
+
+#: inc/customizer-defaults.php:201
+msgid "Tag — index heading"
+msgstr ""
+
+#: inc/customizer-defaults.php:202
+msgid "Tag — clear button label"
+msgstr ""
+
+#: inc/customizer-defaults.php:211 inc/customizer-defaults.php:349 inc/customizer-defaults.php:369
+msgid "Search"
+msgstr ""
+
+#: inc/customizer-defaults.php:212
+msgid "The search view and its suggestion chips. Leave a suggestion empty to drop it."
+msgstr ""
+
+#: inc/customizer-defaults.php:215
+msgid "Field accessible label"
+msgstr ""
+
+#: inc/customizer-defaults.php:216
+msgid "Field placeholder"
+msgstr ""
+
+#: inc/customizer-defaults.php:217
+msgid "Keyboard hint"
+msgstr ""
+
+#: inc/customizer-defaults.php:218
+msgid "Suggestions label"
+msgstr ""
+
+#: inc/customizer-defaults.php:219
+msgid "Suggestion 1"
+msgstr ""
+
+#: inc/customizer-defaults.php:220
+msgid "Suggestion 2"
+msgstr ""
+
+#: inc/customizer-defaults.php:221
+msgid "Suggestion 3"
+msgstr ""
+
+#: inc/customizer-defaults.php:222
+msgid "Suggestion 4"
+msgstr ""
+
+#: inc/customizer-defaults.php:223
+msgid "No results — heading, followed by the query"
+msgstr ""
+
+#: inc/customizer-defaults.php:225
+msgid "No results — primary button"
+msgstr ""
+
+#: inc/customizer-defaults.php:226
+msgid "No results — secondary button"
+msgstr ""
+
+#: inc/customizer-defaults.php:227
+msgid "No results — secondary button link. Defaults to the home page."
+msgstr ""
+
+#: inc/customizer-defaults.php:236
+msgid "404 page"
+msgstr ""
+
+#: inc/customizer-defaults.php:237
+msgid "The recommended list shows the three most recent items; retitle it to match."
+msgstr ""
+
+#: inc/customizer-defaults.php:243
+msgid "Search field label"
+msgstr ""
+
+#: inc/customizer-defaults.php:244
+msgid "Search field placeholder"
+msgstr ""
+
+#: inc/customizer-defaults.php:245
+msgid "Search button label"
+msgstr ""
+
+#: inc/customizer-defaults.php:246 inc/customizer-defaults.php:313
+msgid "Header button label"
+msgstr ""
+
+#: inc/customizer-defaults.php:247
+msgid "Header button link. Defaults to the home page."
+msgstr ""
+
+#: inc/customizer-defaults.php:248
+msgid "Link 1 label"
+msgstr ""
+
+#: inc/customizer-defaults.php:249
+msgid "Link 1 URL. Defaults to the home page."
+msgstr ""
+
+#: inc/customizer-defaults.php:250
+msgid "Link 2 label"
+msgstr ""
+
+#: inc/customizer-defaults.php:251
+msgid "Link 2 URL"
+msgstr ""
+
+#: inc/customizer-defaults.php:252
+msgid "Recommended list heading"
+msgstr ""
+
+#: inc/customizer-defaults.php:261
+msgid "Contact template"
+msgstr ""
+
+#: inc/customizer-defaults.php:262
+msgid "Applies to any page using the Contact template."
+msgstr ""
+
+#: inc/customizer-defaults.php:264
+msgid "Send messages to. Defaults to the site admin address."
+msgstr ""
+
+#: inc/customizer-defaults.php:265
+msgid "Name field label"
+msgstr ""
+
+#: inc/customizer-defaults.php:266
+msgid "Name field placeholder"
+msgstr ""
+
+#: inc/customizer-defaults.php:267
+msgid "Email field label"
+msgstr ""
+
+#: inc/customizer-defaults.php:268
+msgid "Email field placeholder"
+msgstr ""
+
+#: inc/customizer-defaults.php:269
+msgid "Topic field label"
+msgstr ""
+
+#: inc/customizer-defaults.php:270
+msgid "Topic options, one per line"
+msgstr ""
+
+#: inc/customizer-defaults.php:271
+msgid "Item field label"
+msgstr ""
+
+#: inc/customizer-defaults.php:272
+msgid "Item field — first option"
+msgstr ""
+
+#: inc/customizer-defaults.php:273
+msgid "Message field label"
+msgstr ""
+
+#: inc/customizer-defaults.php:274
+msgid "Message field placeholder"
+msgstr ""
+
+#: inc/customizer-defaults.php:275
+msgid "Note beneath message, left"
+msgstr ""
+
+#: inc/customizer-defaults.php:276
+msgid "Note beneath message, right"
+msgstr ""
+
+#: inc/customizer-defaults.php:277
+msgid "Consent checkbox text"
+msgstr ""
+
+#: inc/customizer-defaults.php:278
+msgid "Submit button label"
+msgstr ""
+
+#: inc/customizer-defaults.php:279
+msgid "Validation message"
+msgstr ""
+
+#: inc/customizer-defaults.php:280
+msgid "Success — eyebrow"
+msgstr ""
+
+#: inc/customizer-defaults.php:281
+msgid "Success — heading"
+msgstr ""
+
+#: inc/customizer-defaults.php:282
+msgid "Success — italic line"
+msgstr ""
+
+#: inc/customizer-defaults.php:283
+msgid "Success — body"
+msgstr ""
+
+#: inc/customizer-defaults.php:284
+msgid "Success — reset button"
+msgstr ""
+
+#: inc/customizer-defaults.php:285
+msgid "Direct panel — eyebrow"
+msgstr ""
+
+#: inc/customizer-defaults.php:286
+msgid "Direct panel — heading"
+msgstr ""
+
+#: inc/customizer-defaults.php:287
+msgid "Direct panel — italic line"
+msgstr ""
+
+#: inc/customizer-defaults.php:288
+msgid "Direct panel — row 1 label"
+msgstr ""
+
+#: inc/customizer-defaults.php:289
+msgid "Direct panel — row 1 address"
+msgstr ""
+
+#: inc/customizer-defaults.php:290
+msgid "Direct panel — row 2 label"
+msgstr ""
+
+#: inc/customizer-defaults.php:291
+msgid "Direct panel — row 2 address"
+msgstr ""
+
+#: inc/customizer-defaults.php:292
+msgid "Direct panel — row 3 label"
+msgstr ""
+
+#: inc/customizer-defaults.php:293
+msgid "Direct panel — row 3 value"
+msgstr ""
+
+#: inc/customizer-defaults.php:294
+msgid "Direct panel — quote"
+msgstr ""
+
+#: inc/customizer-defaults.php:295
+msgid "Direct panel — signature"
+msgstr ""
+
+#: inc/customizer-defaults.php:296
+msgid "Direct panel — signature role"
+msgstr ""
+
+#: inc/customizer-defaults.php:297
+msgid "Quick links — eyebrow"
+msgstr ""
+
+#: inc/customizer-defaults.php:298
+msgid "Custom work card — heading"
+msgstr ""
+
+#: inc/customizer-defaults.php:299
+msgid "Custom work card — body"
+msgstr ""
+
+#: inc/customizer-defaults.php:300
+msgid "Custom work card — button"
+msgstr ""
+
+#: inc/customizer-defaults.php:301
+msgid "Custom work card — link"
+msgstr ""
+
+#: inc/customizer-defaults.php:310
+msgid "Downloads template"
+msgstr ""
+
+#: inc/customizer-defaults.php:311
+msgid "The library view. Every block here disappears when its heading is left empty, and the layout reflows to suit."
+msgstr ""
+
+#: inc/customizer-defaults.php:314
+msgid "Header button link"
+msgstr ""
+
+#: inc/customizer-defaults.php:317
+msgid "Side panel — heading. Empty removes the panel."
+msgstr ""
+
+#: inc/customizer-defaults.php:318
+msgid "Side panel — body"
+msgstr ""
+
+#: inc/customizer-defaults.php:319
+msgid "Side panel — rows, one "Label | Value" per line"
+msgstr ""
+
+#: inc/customizer-defaults.php:320
+msgid "Side panel — button label"
+msgstr ""
+
+#: inc/customizer-defaults.php:321
+msgid "Side panel — button link"
+msgstr ""
+
+#: inc/customizer-defaults.php:322
+msgid "Count line. %d is replaced with the number of items."
+msgstr ""
+
+#: inc/customizer-defaults.php:323
+msgid "Browse link label"
+msgstr ""
+
+#: inc/customizer-defaults.php:324
+msgid "Browse link URL. Defaults to the home page."
+msgstr ""
+
+#: inc/customizer-defaults.php:325
+msgid "Upsell card — heading. Empty removes the card."
+msgstr ""
+
+#: inc/customizer-defaults.php:326
+msgid "Upsell card — body"
+msgstr ""
+
+#: inc/customizer-defaults.php:327
+msgid "Upsell card — button label"
+msgstr ""
+
+#: inc/customizer-defaults.php:328
+msgid "Upsell card — button link"
+msgstr ""
+
+#: inc/customizer-defaults.php:329
+msgid "Closing strip — body. Empty removes the strip."
+msgstr ""
+
+#: inc/customizer-defaults.php:330
+msgid "Closing strip — button label"
+msgstr ""
+
+#: inc/customizer-defaults.php:331
+msgid "Closing strip — button link"
+msgstr ""
+
+#: inc/customizer-defaults.php:340
+msgid "Running heads"
+msgstr ""
+
+#: inc/customizer-defaults.php:341
+msgid "The strip beneath the header on each view. One "Label | Value" per line, four lines at most; leave a field empty to hide the strip. Tokens: {count} total items, {found} items in this view, {title} current title, {date} published date, {updated} modified date, {query} search query, {reading} reading time, {uri} requested address, {year} current year."
+msgstr ""
+
+#: inc/customizer-defaults.php:343
+msgid "Home"
+msgstr ""
+
+#: inc/customizer-defaults.php:345 inc/customizer-defaults.php:365
+msgid "Page"
+msgstr ""
+
+#: inc/customizer-defaults.php:346 inc/customizer-defaults.php:366
+msgid "Date archive"
+msgstr ""
+
+#: inc/customizer-defaults.php:347 inc/customizer-defaults.php:367
+msgid "Category"
+msgstr ""
+
+#: inc/customizer-defaults.php:348 inc/customizer-defaults.php:368
+msgid "Tag"
+msgstr ""
+
+#: inc/customizer-defaults.php:350 inc/customizer-defaults.php:370
+msgid "404"
+msgstr ""
+
+#: inc/customizer-defaults.php:351
+msgid "Contact"
+msgstr ""
+
+#: inc/customizer-defaults.php:352 inc/customizer-defaults.php:371
+msgid "Downloads"
+msgstr ""
+
+#: inc/customizer-defaults.php:361
+msgid "Colophon notes"
+msgstr ""
+
+#: inc/customizer-defaults.php:362
+msgid "The small ruled note that closes several views. Inline markup is allowed. Leave a field empty to hide its note."
+msgstr ""
+
+#: inc/customizer.php:57
+msgid "Theme Craft content"
+msgstr ""
+
+#: inc/customizer.php:58
+msgid "Every piece of copy the theme renders that is not a post, a page or a menu. Each field ships with the design\'s original wording."
+msgstr ""
+
+#: inc/enqueue.php:133
+msgid "Could not load the catalogue. Try again."
+msgstr ""
+
+#. translators: %d: number of matching results.
+#: inc/enqueue.php:156
+msgid "%d theme"
+msgstr ""
+
+#. translators: %d: number of matching results.
+#: inc/enqueue.php:158
+msgid "%d themes"
+msgstr ""
+
+#. translators: %d: number of matching results.
+#: inc/enqueue.php:159 search.php:36
+msgid "none"
+msgstr ""
+
+#: inc/enqueue.php:160
+msgid "Search is unavailable right now."
+msgstr ""
+
+#: inc/enqueue.php:182
+msgid "Sending…"
+msgstr ""
+
+#: inc/enqueue.php:183
+msgid "That did not send. Try again, or email us directly."
+msgstr ""
+
+#: inc/enqueue.php:235
+msgid "Remove this row?"
+msgstr ""
+
+#: inc/enqueue.php:236
+msgid "Choose an image"
+msgstr ""
+
+#: inc/enqueue.php:237
+msgid "Use this image"
+msgstr ""
+
+#: inc/meta-boxes.php:112
+msgid "Add row"
+msgstr ""
+
+#: inc/meta-boxes.php:144
+msgid "Remove"
+msgstr ""
+
+#: inc/meta-boxes.php:221
+msgid "Choose image"
+msgstr ""
+
+#: inc/meta-boxes.php:226
+msgid "Clear"
+msgstr ""
+
+#: inc/meta-fields.php:31
+msgid "Pricing & links"
+msgstr ""
+
+#: inc/meta-fields.php:35
+msgid "Free items link straight to the file. Paid items link to an external checkout."
+msgstr ""
+
+#: inc/meta-fields.php:39
+msgid "Pricing"
+msgstr ""
+
+#: inc/meta-fields.php:41
+msgid "Paid"
+msgstr ""
+
+#: inc/meta-fields.php:42
+msgid "Free"
+msgstr ""
+
+#: inc/meta-fields.php:49
+msgid "As it should read, for example $79. Paid items only."
+msgstr ""
+
+#: inc/meta-fields.php:53
+msgid "Checkout link"
+msgstr ""
+
+#: inc/meta-fields.php:54
+msgid "Paid items only."
+msgstr ""
+
+#: inc/meta-fields.php:58
+msgid "Download link"
+msgstr ""
+
+#: inc/meta-fields.php:59
+msgid "Free items only."
+msgstr ""
+
+#: inc/meta-fields.php:63
+msgid "File size"
+msgstr ""
+
+#: inc/meta-fields.php:64
+msgid "For example 4.2 MB."
+msgstr ""
+
+#: inc/meta-fields.php:68
+msgid "Live demo link"
+msgstr ""
+
+#: inc/meta-fields.php:72
+msgid "Live preview link"
+msgstr ""
+
+#: inc/meta-fields.php:78
+msgid "Item details"
+msgstr ""
+
+#: inc/meta-fields.php:85
+msgid "Subtitle"
+msgstr ""
+
+#: inc/meta-fields.php:86
+msgid "One line beneath the name on catalogue cards."
+msgstr ""
+
+#: inc/meta-fields.php:91
+msgid "Overrides the category list above the title on the single view."
+msgstr ""
+
+#: inc/meta-fields.php:99 inc/meta-fields.php:252
+msgid "Version"
+msgstr ""
+
+#: inc/meta-fields.php:103
+msgid "CSS payload"
+msgstr ""
+
+#: inc/meta-fields.php:107
+msgid "Pattern count"
+msgstr ""
+
+#: inc/meta-fields.php:111
+msgid "Lighthouse score"
+msgstr ""
+
+#: inc/meta-fields.php:115
+msgid "Rating"
+msgstr ""
+
+#: inc/meta-fields.php:116
+msgid "Out of five, one decimal place."
+msgstr ""
+
+#: inc/meta-fields.php:120
+msgid "Number of ratings"
+msgstr ""
+
+#: inc/meta-fields.php:124
+msgid "Archive event"
+msgstr ""
+
+#: inc/meta-fields.php:125
+msgid "How this item appears in the date archive ledger."
+msgstr ""
+
+#: inc/meta-fields.php:127 template-parts/ledger-row.php:29
+msgid "Released"
+msgstr ""
+
+#: inc/meta-fields.php:128 template-parts/ledger-row.php:34
+msgid "Updated"
+msgstr ""
+
+#: inc/meta-fields.php:134
+msgid "Library badge"
+msgstr ""
+
+#: inc/meta-fields.php:135
+msgid "Shown on the Downloads card, for example "Update ready". Leave empty to hide it."
+msgstr ""
+
+#: inc/meta-fields.php:139
+msgid "Preview panel caption"
+msgstr ""
+
+#: inc/meta-fields.php:140
+msgid "For example founder.example.com / pricing."
+msgstr ""
+
+#: inc/meta-fields.php:144
+msgid "Preview panel dimensions"
+msgstr ""
+
+#: inc/meta-fields.php:145
+msgid "For example 1440 × 900."
+msgstr ""
+
+#: inc/meta-fields.php:149
+msgid "Full changelog link"
+msgstr ""
+
+#: inc/meta-fields.php:153
+msgid "Child theme link"
+msgstr ""
+
+#: inc/meta-fields.php:157
+msgid "Design file link"
+msgstr ""
+
+#: inc/meta-fields.php:163
+msgid "Datasheet"
+msgstr ""
+
+#: inc/meta-fields.php:167
+msgid "The ruled specification list beside the title on the single view."
+msgstr ""
+
+#: inc/meta-fields.php:172 inc/meta-fields.php:300 inc/meta-fields.php:315
+msgid "Label"
+msgstr ""
+
+#: inc/meta-fields.php:176
+msgid "Value"
+msgstr ""
+
+#: inc/meta-fields.php:182
+msgid "Preview gallery"
+msgstr ""
+
+#: inc/meta-fields.php:186
+msgid "The small previews beneath the main image. The featured image supplies the large one."
+msgstr ""
+
+#: inc/meta-fields.php:191
+msgid "Image"
+msgstr ""
+
+#: inc/meta-fields.php:195
+msgid "Caption"
+msgstr ""
+
+#: inc/meta-fields.php:201
+msgid "Build decisions"
+msgstr ""
+
+#: inc/meta-fields.php:205
+msgid "The row of cards explaining how the item is built."
+msgstr ""
+
+#: inc/meta-fields.php:210
+msgid "Kicker"
+msgstr ""
+
+#: inc/meta-fields.php:214
+msgid "Heading"
+msgstr ""
+
+#: inc/meta-fields.php:224
+msgid "In the download"
+msgstr ""
+
+#: inc/meta-fields.php:228
+msgid "Two-column list of what the download contains."
+msgstr ""
+
+#: inc/meta-fields.php:233
+msgid "Item"
+msgstr ""
+
+#: inc/meta-fields.php:237
+msgid "Badge"
+msgstr ""
+
+#: inc/meta-fields.php:243 template-parts/download-card.php:94
+msgid "Changelog"
+msgstr ""
+
+#: inc/meta-fields.php:247
+msgid "Newest entry first."
+msgstr ""
+
+#: inc/meta-fields.php:256
+msgid "Date"
+msgstr ""
+
+#: inc/meta-fields.php:260
+msgid "What changed"
+msgstr ""
+
+#: inc/meta-fields.php:266
+msgid "Page header"
+msgstr ""
+
+#: inc/meta-fields.php:283
+msgid "Page statistics"
+msgstr ""
+
+#: inc/meta-fields.php:287
+msgid "The ruled figures beneath the standfirst. Leave empty to hide the row."
+msgstr ""
+
+#: inc/meta-fields.php:292
+msgid "Figure"
+msgstr ""
+
+#: inc/meta-fields.php:296
+msgid "Unit"
+msgstr ""
+
+#: inc/meta-fields.php:306
+msgid "Quick links"
+msgstr ""
+
+#: inc/meta-fields.php:310
+msgid "Used by the Contact template for its "faster than writing" list."
+msgstr ""
+
+#: inc/meta-fields.php:319
+msgid "Link"
+msgstr ""
+
+#: inc/rest-contact.php:122
+msgid "Please agree to the privacy policy before sending."
+msgstr ""
+
+#: inc/rest-contact.php:130
+msgid "That email address does not look right."
+msgstr ""
+
+#: inc/rest-contact.php:138
+msgid "Add a message before sending."
+msgstr ""
+
+#: inc/rest-contact.php:158
+msgid "That is a lot of messages in a short time. Try again a little later."
+msgstr ""
+
+#. translators: 1: site name, 2: selected topic.
+#: inc/rest-contact.php:173
+msgid "[%1$s] %2$s"
+msgstr ""
+
+#: inc/rest-contact.php:175
+msgid "Message from the contact form"
+msgstr ""
+
+#. translators: %s: sender name.
+#: inc/rest-contact.php:179
+msgid "Name: %s"
+msgstr ""
+
+#. translators: %s: sender email address.
+#: inc/rest-contact.php:180
+msgid "Email: %s"
+msgstr ""
+
+#. translators: %s: selected topic.
+#: inc/rest-contact.php:181
+msgid "Topic: %s"
+msgstr ""
+
+#. translators: %s: selected catalogue item.
+#: inc/rest-contact.php:182
+msgid "Item: %s"
+msgstr ""
+
+#: inc/rest-contact.php:197
+msgid "The message could not be sent. Please email us directly."
+msgstr ""
+
+#: inc/rest-contact.php:237
+msgid "That form has expired. Go back, reload the page and try again."
+msgstr ""
+
+#: inc/rest-contact.php:238
+msgid "Security check failed"
+msgstr ""
+
+#. translators: %s: search query.
+#: inc/schema.php:264
+msgid "Search: %s"
+msgstr ""
+
+#: inc/setup.php:58
+msgid "Page Index (sidebar on pages)"
+msgstr ""
+
+#: inc/setup.php:59
+msgid "Footer — first column"
+msgstr ""
+
+#: inc/setup.php:60
+msgid "Footer — second column"
+msgstr ""
+
+#: inc/setup.php:90
+msgid "Catalogue card (800×600)"
+msgstr ""
+
+#: inc/setup.php:91
+msgid "Large preview (1600×1000)"
+msgstr ""
+
+#: inc/setup.php:92
+msgid "Gallery thumbnail (500×312)"
+msgstr ""
+
+#: inc/setup.php:93
+msgid "Download card (600×375)"
+msgstr ""
+
+#. translators: %s: download size, for example "4.2 MB".
+#: inc/template-functions.php:148
+msgid "Download — %s"
+msgstr ""
+
+#. translators: %s: download size, for example "4.2 MB".
+#: inc/template-functions.php:149
+msgid "Download"
+msgstr ""
+
+#. translators: %s: formatted price, for example "$79".
+#: inc/template-functions.php:155
+msgid "Buy for %s"
+msgstr ""
+
+#. translators: %s: formatted price, for example "$79".
+#: inc/template-functions.php:156
+msgid "Buy"
+msgstr ""
+
+#. translators: 1: post title, 2: formatted price.
+#: inc/template-functions.php:199
+msgid "Buy %1$s — %2$s"
+msgstr ""
+
+#: inc/template-functions.php:524
+msgctxt "search match field"
+msgid "Title"
+msgstr ""
+
+#: inc/template-functions.php:529
+msgctxt "search match field"
+msgid "Category"
+msgstr ""
+
+#: inc/template-functions.php:534
+msgctxt "search match field"
+msgid "Tags"
+msgstr ""
+
+#: inc/template-functions.php:539
+msgctxt "search match field"
+msgid "Description"
+msgstr ""
+
+#. translators: 1: primary matched field, 2: secondary matched field.
+#: inc/template-functions.php:597
+msgctxt "search match fields"
+msgid "%1$s + %2$s"
+msgstr ""
+
+#: inc/template-tags.php:30
+msgid "Skip to content"
+msgstr ""
+
+#. translators: %s: site name.
+#: inc/template-tags.php:94
+msgid "%s, home"
+msgstr ""
+
+#: inc/template-tags.php:338
+msgid "Published: "
+msgstr ""
+
+#: inc/template-tags.php:345
+msgid "Category: "
+msgstr ""
+
+#: inc/template-tags.php:355
+msgid "Tags: "
+msgstr ""
+
+#: inc/template-tags.php:384
+msgid "Breadcrumb"
+msgstr ""
+
+#. translators: %d: estimated reading time in minutes.
+#: inc/template-tags.php:486 page.php:33
+msgid "%d min"
+msgid_plural "%d min"
+msgstr[0] ""
+msgstr[1] ""
+
+#. translators: %s: formatted result count, for example "3 themes".
+#: search.php:70
+msgid "%s match your search"
+msgstr ""
+
+#: search.php:120
+msgid "Results"
+msgstr ""
+
+#: search.php:130
+msgid "that"
+msgstr ""
+
+#: tag.php:57
+msgid "Tags"
+msgstr ""
+
+#. translators: 1: number of items, 2: tag name.
+#: tag.php:120
+msgid "%1$s theme tagged %2$s"
+msgid_plural "%1$s themes tagged %2$s"
+msgstr[0] ""
+msgstr[1] ""
+
+#. translators: %s: item name. Rendered as "Live demo" with the name hidden from view.
+#: template-parts/card.php:101
+msgid "Live demo ↗%s"
+msgstr ""
+
+#. translators: 1: label such as "All", 2: total number of items.
+#: template-parts/catalog-filter.php:37 template-parts/single/license.php:42
+msgid "%1$s %2$s"
+msgstr ""
+
+#: template-parts/contact-form.php:56
+msgid "Leave this field empty"
+msgstr ""
+
+#: template-parts/content-page.php:65
+msgid "Page sections"
+msgstr ""
+
+#: template-parts/download-card.php:37
+msgid "Version: "
+msgstr ""
+
+#: template-parts/download-card.php:44
+msgid "Updated: "
+msgstr ""
+
+#: template-parts/download-card.php:83
+msgid "Child theme"
+msgstr ""
+
+#: template-parts/download-card.php:87
+msgid "Design file ↗"
+msgstr ""
+
+#. translators: 1: label such as "Newest", 2: publication date.
+#: template-parts/hero-featured.php:50
+msgid "%1$s — %2$s"
+msgstr ""
+
+#. translators: %s: item name.
+#: template-parts/hero-featured.php:74 template-parts/single/gallery.php:47
+msgid "%s preview"
+msgstr ""
+
+#. translators: %s: version number.
+#: template-parts/ledger-row.php:28
+msgid "Released %s"
+msgstr ""
+
+#. translators: %s: version number.
+#: template-parts/ledger-row.php:33
+msgid "Updated %s"
+msgstr ""
+
+#. translators: 1: first item number on this page, 2: last item number on this page.
+#: template-parts/pagination.php:52
+msgctxt "item range"
+msgid "%1$s–%2$s"
+msgstr ""
+
+#. translators: 1: what is being counted, 2: the range shown on this page, 3: total number of items.
+#: template-parts/pagination.php:59
+msgid "%1$s %2$s of %3$s"
+msgstr ""
+
+#: template-parts/pagination.php:74 template-parts/pagination.php:76
+msgid "← Prev"
+msgstr ""
+
+#: template-parts/pagination.php:84
+msgid ", current page"
+msgstr ""
+
+#. translators: %s: page number.
+#: template-parts/pagination.php:93
+msgid "Page %s"
+msgstr ""
+
+#: template-parts/pagination.php:104 template-parts/pagination.php:106
+msgid "Next →"
+msgstr ""
+
+#. translators: %s: relevance percentage.
+#: template-parts/search-result.php:32
+msgid "Match %s%%"
+msgstr ""
+
+#. translators: %s: formatted price.
+#: template-parts/single/buy-bar.php:28
+msgid "Buy %s"
+msgstr ""
+
+#. translators: %s: release date.
+#: template-parts/single/changelog.php:42
+msgid "— %s"
+msgstr ""

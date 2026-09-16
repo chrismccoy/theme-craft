@@ -1,0 +1,211 @@
+@tailwind base;
+@tailwind components;
+
+@layer base {
+	html {
+		-webkit-text-size-adjust: 100%;
+	}
+
+	code,
+	kbd,
+	samp {
+		font-feature-settings: 'tnum' 1;
+	}
+
+	.skip-link {
+		position: absolute;
+		left: -9999px;
+		top: 0;
+		z-index: 100000;
+	}
+
+	.skip-link:focus {
+		left: 1.5rem;
+		top: 1.5rem;
+		width: auto;
+		height: auto;
+		display: inline-flex;
+		align-items: center;
+		justify-content: center;
+		border-radius: 0.25rem;
+		border-width: 1px;
+		border-color: theme('colors.ink');
+		background-color: theme('colors.ink');
+		padding: 0.75rem 1.375rem;
+		font-family: theme('fontFamily.mono[0]');
+		font-size: theme('fontSize.label[0]');
+		letter-spacing: 0.14em;
+		line-height: 1.4;
+		text-transform: uppercase;
+		color: theme('colors.plate');
+		box-shadow: theme('boxShadow.key');
+		outline: 2px solid theme('colors.ultra');
+		outline-offset: 4px;
+	}
+
+	@media (prefers-reduced-motion: reduce) {
+		.animate-set-in,
+		.animate-fade-up {
+			animation: none !important;
+			opacity: 1 !important;
+			transform: none !important;
+		}
+	}
+}
+
+@layer components {
+	.entry-content p {
+		@apply leading-7 text-graphite;
+	}
+
+	.entry-content > * + * {
+		@apply mt-[1.125rem];
+	}
+
+	.entry-content h2 {
+		@apply mt-12 font-display text-display-m text-ink;
+	}
+
+	.entry-content h3 {
+		@apply mt-10 font-display text-display-s text-ink;
+	}
+
+	.entry-content h4,
+	.entry-content h5,
+	.entry-content h6 {
+		@apply mt-8 font-mono text-meta uppercase text-graphite;
+	}
+
+	.entry-content ul,
+	.entry-content ol {
+		@apply max-w-[62ch] list-none p-0;
+	}
+
+	.entry-content li {
+		@apply border-b border-hair py-3 text-[15px] text-ink;
+	}
+
+	.entry-content li + li {
+		@apply mt-0;
+	}
+
+	.entry-content blockquote {
+		@apply mt-14 rounded border border-ink bg-ink p-8 text-plate shadow-dark-slip md:p-12;
+	}
+
+	.entry-content blockquote p {
+		@apply max-w-[20ch] font-display text-display-l text-plate;
+	}
+
+	.entry-content blockquote cite,
+	.entry-content blockquote footer {
+		@apply mt-8 block font-mono text-spec uppercase not-italic text-plate/60;
+	}
+
+	.entry-content code {
+		@apply rounded-sm border border-hair bg-paper px-1 py-0.5 font-mono text-[0.6875em] normal-case tracking-normal text-ink;
+	}
+
+	.entry-content pre {
+		@apply mt-6 overflow-x-auto rounded border border-rule bg-plate p-5 font-mono text-[13px] leading-6 text-ink;
+	}
+
+	.entry-content pre code {
+		@apply border-0 bg-transparent p-0 text-[1em];
+	}
+
+	.entry-content a {
+		@apply text-ink underline decoration-well decoration-1 underline-offset-[3px] transition-colors hover:decoration-ultra focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-ultra;
+	}
+
+	.entry-content strong {
+		@apply font-medium text-ink;
+	}
+
+	.entry-content em {
+		@apply italic;
+	}
+
+	.entry-content hr {
+		@apply my-12 border-0 border-t border-rule;
+	}
+
+	.entry-content img {
+		@apply h-auto max-w-full rounded border border-rule;
+	}
+
+	.entry-content figure {
+		@apply mt-8;
+	}
+
+	.entry-content figcaption {
+		@apply mt-3 font-mono text-meta uppercase text-graphite;
+	}
+
+	.entry-content table {
+		@apply mt-8 w-full border-collapse text-[14px];
+	}
+
+	.entry-content th {
+		@apply border-b border-rule py-3 text-left font-mono text-meta uppercase text-graphite;
+	}
+
+	.entry-content td {
+		@apply border-b border-hair py-3 text-ink;
+	}
+}
+
+@tailwind utilities;
+
+.screen-reader-text {
+	@apply sr-only;
+}
+
+.screen-reader-text:focus {
+	@apply not-sr-only absolute left-6 top-6 z-[100000] inline-flex items-center justify-center rounded border border-ink bg-ink px-[1.375rem] py-3 font-mono text-label uppercase text-plate shadow-key;
+}
+
+.alignleft {
+	@apply mb-4 mr-6 float-left;
+}
+
+.alignright {
+	@apply mb-4 ml-6 float-right;
+}
+
+.aligncenter {
+	@apply mx-auto block;
+}
+
+.alignwide {
+	@apply max-w-[min(100%,72rem)];
+}
+
+.alignfull {
+	@apply max-w-none;
+}
+
+.wp-caption {
+	@apply max-w-full;
+}
+
+.wp-caption-text,
+.gallery-caption {
+	@apply mt-3 font-mono text-meta uppercase text-graphite;
+}
+
+article.sticky {
+	position: relative;
+}
+
+.post-password-form input[type='password'] {
+	@apply w-full rounded border border-rule bg-paper px-4 py-3 text-[0.9375rem] text-ink transition focus:border-ink focus:bg-plate focus:outline-none focus:ring-2 focus:ring-ultra/30;
+}
+
+.post-password-form input[type='submit'] {
+	@apply mt-3 inline-flex cursor-pointer items-center justify-center rounded border border-ink bg-ink px-[1.375rem] py-3 font-mono text-label uppercase text-plate shadow-key transition duration-150 hover:-translate-x-px hover:-translate-y-px hover:shadow-key-slip motion-reduce:transition-none;
+}
+
+.tag-count {
+	@apply ml-1 align-super font-mono text-[0.5rem] tracking-[0.08em] text-graphite;
+}

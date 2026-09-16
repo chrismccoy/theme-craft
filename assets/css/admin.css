@@ -1,0 +1,113 @@
+.theme-craft-fields {
+	display: grid;
+	grid-template-columns: 1fr;
+	gap: 18px 20px;
+}
+
+@media (min-width: 783px) {
+	.theme-craft-fields--wide {
+		grid-template-columns: repeat(2, minmax(0, 1fr));
+	}
+}
+
+.theme-craft-field--full {
+	grid-column: 1 / -1;
+}
+
+.theme-craft-field label {
+	display: block;
+	margin-bottom: 6px;
+	font-weight: 600;
+}
+
+.theme-craft-field input[type='text'],
+.theme-craft-field input[type='url'],
+.theme-craft-field input[type='email'],
+.theme-craft-field input[type='number'],
+.theme-craft-field select,
+.theme-craft-field textarea {
+	width: 100%;
+	max-width: 100%;
+}
+
+.theme-craft-field textarea {
+	min-height: 72px;
+	resize: vertical;
+}
+
+.theme-craft-field .description {
+	margin: 6px 0 0;
+}
+
+.theme-craft-row {
+	display: grid;
+	grid-template-columns: minmax(0, 1fr) auto;
+	align-items: start;
+	gap: 16px;
+	margin-bottom: 12px;
+	padding: 16px;
+	border: 1px solid #dcdcde;
+	border-radius: 4px;
+	background: #fff;
+}
+
+.theme-craft-row-fields {
+	display: grid;
+	grid-template-columns: 1fr;
+	gap: 16px;
+}
+
+@media (min-width: 783px) {
+	.theme-craft-row-fields {
+		grid-template-columns: repeat(var(--theme-craft-columns, 2), minmax(0, 1fr));
+	}
+}
+
+.theme-craft-row-action-spacer {
+	display: block;
+	margin-bottom: 6px;
+	font-weight: 600;
+	line-height: 1.4;
+}
+
+.theme-craft-row-action-spacer::before {
+	content: "\00a0";
+}
+
+@media (max-width: 782px) {
+	.theme-craft-row {
+		grid-template-columns: 1fr;
+	}
+
+	.theme-craft-row-action {
+		justify-self: start;
+	}
+
+	.theme-craft-row-action-spacer {
+		display: none;
+	}
+}
+
+.theme-craft-add-row {
+	margin-top: 4px;
+}
+
+.theme-craft-image {
+	margin-bottom: 8px;
+}
+
+.theme-craft-image img {
+	display: block;
+	max-width: 160px;
+	height: auto;
+	border: 1px solid #dcdcde;
+	border-radius: 3px;
+}
+
+.theme-craft-image:empty {
+	display: none;
+}
+
+.theme-craft-field .theme-craft-pick-image + .theme-craft-clear-image {
+	margin-left: 6px;
+}
